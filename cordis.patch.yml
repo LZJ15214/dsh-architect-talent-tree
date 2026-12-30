@@ -1,0 +1,7 @@
+- insert:
+    - id: archtree
+      name: dsh-architect-talent-tree
+      # Optional: store this plugin's map somewhere else.
+      # The default is $DSH_HOME/archtree/knowledge.json.
+      # config:
+      #   dataFile: /absolute/path/knowledge.json

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Architect talent tree",
+    "description": "Adds the Architect talent tree to the left sidebar: 23 chapter goals and 718 prerequisite-linked system-architecture knowledge points. Every point starts unlit; this plugin saves your mastery data in $DSH_HOME/archtree/knowledge.json. Conversation content follows your DSH session and model settings."
+  }
+}

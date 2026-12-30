@@ -1,0 +1,81 @@
+{
+  "name": "dsh-architect-talent-tree",
+  "version": "0.1.0",
+  "description": "Bundled system-architecture talent tree for DeepSeek Harness: 23 chapter goals, 718 prerequisite-linked knowledge points, and no preloaded learner progress.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "deepseek-harness",
+    "deepseek-harness-plugin",
+    "talent-tree",
+    "skill-tree",
+    "learning",
+    "knowledge-graph",
+    "education",
+    "system-architect",
+    "system-architecture",
+    "curriculum"
+  ],
+  "author": "LZJ15214",
+  "license": "MIT",
+  "homepage": "https://github.com/LZJ15214/dsh-architect-talent-tree#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LZJ15214/dsh-architect-talent-tree.git"
+  },
+  "bugs": {
+    "url": "https://github.com/LZJ15214/dsh-architect-talent-tree/issues"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.png"
+  },
+  "files": [
+    "index.js",
+    "graph.js",
+    "store.js",
+    "client.js",
+    "seed.json",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.png",
+    "icon.svg",
+    "scripts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.5",
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "check:seed": "node scripts/check-seed.mjs",
+    "prepack": "npm test && npm run check:seed"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  }
+}
