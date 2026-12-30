@@ -15,16 +15,12 @@
 
 ## 安装
 
-在 DSH 的插件市场搜索 **Architect talent tree** 或 **架构师天赋树**，点击安装即可。也可以在对话中让 agent 用 `plugin_manager` 安装：
+在 DSH 的插件市场搜索 **Architect talent tree** 或 **架构师天赋树**，点击安装即可。市场条目附有本仓库的 [v0.1.0 预构建 tarball](https://github.com/LZJ15214/dsh-architect-talent-tree/releases/download/v0.1.0/dsh-architect-talent-tree-0.1.0.tgz)，不要求本地构建。
+
+也可以先下载这个 tarball，再用 DSH 的插件管理功能安装该本地 tarball。命令行用户可以用：
 
 ```text
-install_bundle: dsh-architect-talent-tree@0.1.0
-```
-
-或者从命令行安装（首次发布可能还在 npm 的安全等待期，可指定版本）：
-
-```text
-dsh plugin --profile <profile> add dsh-architect-talent-tree@0.1.0
+dsh plugin --profile <profile> add C:\path\to\dsh-architect-talent-tree-0.1.0.tgz
 ```
 
 兼容 DeepSeek Harness `^0.3.0-rc.5`，需要 Node.js 22.13 或更新版本。
